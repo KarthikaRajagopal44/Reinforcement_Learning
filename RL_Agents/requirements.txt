@@ -1,0 +1,24 @@
+# Core Deep Learning & Model Optimization 
+torch>=2.4.0
+unsloth
+vllm>=0.6.0
+bitsandbytes
+accelerate
+peft
+transformers>=4.47.0
+trl>=0.12.0
+
+# Data Handling & Processing 
+datasets
+pandas
+financial_phrasebank
+sentencepiece
+protobuf
+
+#  Interface & UI 
+gradio
+
+# Utilities 
+scipy
+huggingface_hub
+python-dotenv
